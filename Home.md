@@ -16,7 +16,7 @@ Si estamos en Windows nos descargamos la versión más reciente que sea estable 
 
 Si estamos en Linux hacemos lo mismo pero con la versión del formato **.tgz**
 
-https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Descargar%20Moodle.PNG?raw=true
+https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Descargar%20Moodle.PNG
 
 Una vez esté descargado y descomprimido metemos esa carpeta en **C:/xampp/htdocs** (Le podemos cambiar el nombre a la carpeta, es opcional)
 
