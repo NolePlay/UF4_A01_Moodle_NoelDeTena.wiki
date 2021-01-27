@@ -6,4 +6,5 @@
 - Como mínimo 512 MB de almacenamiento. 1 GB es lo más recomendado, y 8 GB para un servidor.
 
 **Como vamos a instalarlo a través de Wordpress necesitamos una base de datos, lo haremos con PhpMyAdmin a través de XAMPP, a continuación dejo el enlace de la Wiki anterior sobre la instalación de XAMPP**
+
 https://github.com/NolePlay/UF3_A4_wordpress/wiki
