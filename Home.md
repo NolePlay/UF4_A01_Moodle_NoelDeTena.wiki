@@ -23,9 +23,15 @@ Una vez esté descargado y descomprimido metemos esa carpeta en **C:/xampp/htdoc
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/htdocs-moodle.PNG)
 
 ## **Configuración PhpMyAdmin (base de datos)**
-Lo único que hay que hacer es crear la base de datos. Para eso vamos una vez dentro de PhpMyAdmin vamos a **Bases de datos** y creamos la nuestra, a poder ser con el mismo nombre que a carpeta que hemos movido a **htdocs**.
+Lo primero es ejecutar los servicios **Apache** y **MySQL** del XAMPP para poder acceder a la base de datos.
 
+Luego escribimos en el navegador favorito **localhost/**, le damos enter y nos saldrá la página principal de PhpMyAdmin.
 
+![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/PhpMyAdmin-localhost.PNG)
+
+A continuación lo único que hay que hacer es crear la base de datos. Para eso vamos una vez dentro de PhpMyAdmin vamos a **Bases de datos** y creamos la nuestra, a poder ser con el mismo nombre que a carpeta que hemos movido a **htdocs**.
+
+![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/PhpMyAdmin-crear%20base%20de%20datos.PNG)
 
 ## **Errores comunes**
 
