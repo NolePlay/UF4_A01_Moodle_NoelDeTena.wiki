@@ -1,4 +1,4 @@
-# INSTALACIÓN MOODLE EN LOCAL
+# INSTALACIÓN DE MOODLE EN LOCAL
 ## **Pasos Previos a la Instalación:**
 **Requisitos máquina física**
 - 200 MB de disco duro.
