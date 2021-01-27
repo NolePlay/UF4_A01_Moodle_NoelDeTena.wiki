@@ -49,21 +49,36 @@ El siguiente paso sería seleccionar el tipo de base de datos, nosotros al usar 
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-3.PNG)
 ________________________________________________________________________________________________________________________________________________
 
+En esta pestaña tocamos lo que son los ajustes de la base de datos, el servidor, el nombre (tiene que ser igual que hemos puesto en el PhpMyAdmin cuando la hemos creado), el nombre de usuario y el prefijo de las tablas.
 
-________________________________________________________________________________________________________________________________________________
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-4.PNG)
 ________________________________________________________________________________________________________________________________________________
+
+Aquí no tenemos que hacer nada, solo tenemos que hacer clic en **Continuar**.
+
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-5.PNG)
 ________________________________________________________________________________________________________________________________________________
+
+En esta pestaña nos mostrará un resumen de lo que hemos instalado.
+
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-6.PNG)
 ________________________________________________________________________________________________________________________________________________
+
+Ahora toca configurar tanto el nombre de usuario, como la contraseña y el correo, esto lo hacemos para tener acceso de Administrador al Moodle.
+
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-7.PNG)
 ________________________________________________________________________________________________________________________________________________
+
+Una vez acabado todo este proceso nos saldrá esto, ya habremos acabado la instalación.
+
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-8.PNG)
 ________________________________________________________________________________________________________________________________________________
+
+Para entrar otra vez si cerramos la pestaña tendremos que iniciar sesión con el usuario que hemos creado antes. 
+
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-9.PNG)
 ________________________________________________________________________________________________________________________________________________
-## **Errores comunes**
+
 
 
 
