@@ -9,7 +9,7 @@
 
 https://github.com/NolePlay/UF3_A4_wordpress/wiki
 
-## **Preparación Moodle**
+## **-Preparación Moodle**
 Lo primero es ir a la página oficial de descarga del Moodle --> (Enlace) https://download.moodle.org/
 
 Si estamos en Windows nos descargamos la versión más reciente que sea estable en formato **.zip**
@@ -24,7 +24,7 @@ Una vez esté descargado y descomprimido metemos esa carpeta en **C:/xampp/htdoc
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/htdocs-moodle.PNG)
 ________________________________________________________________________________________________________________________________________________
 
-## **Configuración PhpMyAdmin (base de datos)**
+## **-Configuración PhpMyAdmin (base de datos)**
 Lo primero es ejecutar los servicios **Apache** y **MySQL** del XAMPP para poder acceder a la base de datos.
 
 Luego escribimos en el navegador favorito **localhost/**, le damos enter y nos saldrá la página principal de PhpMyAdmin.
@@ -37,7 +37,7 @@ A continuación lo único que hay que hacer es crear la base de datos. Para eso 
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/PhpMyAdmin-crear%20base%20de%20datos.PNG)
 ________________________________________________________________________________________________________________________________________________
 
-## **Instalación Moodle**
+## **-Instalación Moodle**
 Para entrar en la instalación de Moodle, habiendo completado todos los pasos anteriores, vamos al navegador y buscamos **localhost/moodle_noel/install.php**. A continuación seleccionamos el idioma en el que queremos que esté el Moodle.
 
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-1.PNG)
