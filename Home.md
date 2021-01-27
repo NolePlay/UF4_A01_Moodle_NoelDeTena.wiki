@@ -1,4 +1,4 @@
-# INSTALACIÓN MOODLE EN LOCAL A TRAVÉS DE WORDPRESS
+# INSTALACIÓN MOODLE EN LOCAL
 ## **Pasos Previos a la Instalación:**
 **Requisitos máquina física**
 - 200 MB de disco duro.
