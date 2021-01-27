@@ -34,7 +34,7 @@ A continuación lo único que hay que hacer es crear la base de datos. Para eso 
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/PhpMyAdmin-crear%20base%20de%20datos.PNG)
 
 ## **Instalación Moodle**
-Para entrar en la instalación de Moodle, habiendo completado todos los pasos anteriores, vamos al navegador y buscamos 
+Para entrar en la instalación de Moodle, habiendo completado todos los pasos anteriores, vamos al navegador y buscamos **localhost/moodle_noel/install.php**
 
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-1.PNG)
 
