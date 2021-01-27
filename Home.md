@@ -1,4 +1,6 @@
 # INSTALACIÓN MOODLE EN LOCAL A TRAVÉS DE WORDPRESS
 ## **Pasos Previos a la Instalación:**
 **Requisitos máquina física**
-
+- 200 MB de disco duro.
+- Un procesador de 2Ghz
+- Como mínimo 512 MB de almacenamiento. 1 GB es lo más recomendado, y 8 GB para un servidor.
