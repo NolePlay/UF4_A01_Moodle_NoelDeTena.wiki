@@ -15,3 +15,41 @@ Lo primero es ir a la página oficial de descarga del Moodle --> (Enlace) https:
 Si estamos en Windows nos descargamos la versión más reciente que sea estable en formato **.zip**
 
 Si estamos en Linux hacemos lo mismo pero con la versión del formato **.tgz**
+
+Una vez esté descargado y descomprimido metemos esa carpeta en **C:/xampp/htdocs** (Le podemos cambiar el nombre a la carpeta, es opcional)
+
+## **Configuración PhpMyAdmin (base de datos)**
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
