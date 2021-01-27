@@ -38,7 +38,23 @@ Para entrar en la instalación de Moodle, habiendo completado todos los pasos an
 
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-1.PNG)
 
+![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-2.PNG)
 
+![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-3.PNG)
+
+![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-3.PNG)
+
+![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-4.PNG)
+
+![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-5.PNG)
+
+![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-6.PNG)
+
+![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-7.PNG)
+
+![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-8.PNG)
+
+![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-9.PNG)
 ## **Errores comunes**
 
 
