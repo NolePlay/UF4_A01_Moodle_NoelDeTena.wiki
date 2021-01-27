@@ -11,3 +11,4 @@ https://github.com/NolePlay/UF3_A4_wordpress/wiki
 
 ## **Instalación Moodle**
 Lo primero es ir a la página oficial de descarga del Moodle --> (Enlace) https://download.moodle.org/
+Si estamos en Windows nos descargamos la versión más reciente que sea estable en formato **.zip**
