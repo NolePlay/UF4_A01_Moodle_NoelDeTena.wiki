@@ -9,7 +9,7 @@
 
 https://github.com/NolePlay/UF3_A4_wordpress/wiki
 
-## **Instalación Moodle**
+## **Preparación Moodle**
 Lo primero es ir a la página oficial de descarga del Moodle --> (Enlace) https://download.moodle.org/
 
 Si estamos en Windows nos descargamos la versión más reciente que sea estable en formato **.zip**
@@ -32,6 +32,12 @@ Luego escribimos en el navegador favorito **localhost/**, le damos enter y nos s
 A continuación lo único que hay que hacer es crear la base de datos. Para eso vamos a PhpMyAdmin y una vez dentro vamos a **Bases de datos** y creamos la nuestra, a poder ser con el mismo nombre que a carpeta que hemos movido a **htdocs**.
 
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/PhpMyAdmin-crear%20base%20de%20datos.PNG)
+
+## **Instalación Moodle**
+Para entrar en la instalación de Moodle, habiendo completado todos los pasos anteriores, vamos al navegador y buscamos 
+
+![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-1.PNG)
+
 
 ## **Errores comunes**
 
