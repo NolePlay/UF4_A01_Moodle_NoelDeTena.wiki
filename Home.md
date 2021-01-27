@@ -4,3 +4,5 @@
 - 200 MB de disco duro.
 - Un procesador de 2Ghz
 - Como mínimo 512 MB de almacenamiento. 1 GB es lo más recomendado, y 8 GB para un servidor.
+
+**Como vamos a instalarlo a través de Wordpress necesitamos una base de datos, lo haremos con PhpMyAdmin a través de XAMPP**
