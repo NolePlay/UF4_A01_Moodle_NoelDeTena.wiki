@@ -25,7 +25,7 @@ Lo único que hay que hacer es crear la base de datos. Para eso vamos una vez de
 
 
 
-
+## **Errores comunes**
 
 
 
