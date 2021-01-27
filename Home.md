@@ -38,27 +38,31 @@ Para entrar en la instalación de Moodle, habiendo completado todos los pasos an
 
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-1.PNG)
 
+________________________________________________________________________________________________________________________________________________
 Aquí seleccionamos la ruta de instalación del Moodle, tanto la URL como la ruta en local.
 
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-2.PNG)
+________________________________________________________________________________________________________________________________________________
 
 El siguiente paso sería seleccionar el tipo de base de datos, nosotros al usar XAMPP con PhpMyAdmin seleccionamos MariaDB, aunque se puede seleccionar cualquiera de las que hay disponibles.
 
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-3.PNG)
+________________________________________________________________________________________________________________________________________________
 
 
-
+________________________________________________________________________________________________________________________________________________
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-4.PNG)
-
+________________________________________________________________________________________________________________________________________________
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-5.PNG)
-
+________________________________________________________________________________________________________________________________________________
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-6.PNG)
-
+________________________________________________________________________________________________________________________________________________
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-7.PNG)
-
+________________________________________________________________________________________________________________________________________________
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-8.PNG)
-
+________________________________________________________________________________________________________________________________________________
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Moodle-9.PNG)
+________________________________________________________________________________________________________________________________________________
 ## **Errores comunes**
 
 
