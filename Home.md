@@ -29,7 +29,7 @@ Luego escribimos en el navegador favorito **localhost/**, le damos enter y nos s
 
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/PhpMyAdmin-localhost.PNG)
 
-A continuación lo único que hay que hacer es crear la base de datos. Para eso vamos una vez dentro de PhpMyAdmin vamos a **Bases de datos** y creamos la nuestra, a poder ser con el mismo nombre que a carpeta que hemos movido a **htdocs**.
+A continuación lo único que hay que hacer es crear la base de datos. Para eso vamos a PhpMyAdmin y una vez dentro vamos a **Bases de datos** y creamos la nuestra, a poder ser con el mismo nombre que a carpeta que hemos movido a **htdocs**.
 
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/PhpMyAdmin-crear%20base%20de%20datos.PNG)
 
