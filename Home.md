@@ -8,3 +8,6 @@
 **Como vamos a instalarlo a través de Wordpress necesitamos una base de datos, lo haremos con PhpMyAdmin a través de XAMPP, a continuación dejo el enlace de la Wiki anterior sobre la instalación de XAMPP**
 
 https://github.com/NolePlay/UF3_A4_wordpress/wiki
+
+## **Instalación Moodle**
+Lo primero es ir a la página oficial de descarga del Moodle --> (Enlace) https://download.moodle.org/
