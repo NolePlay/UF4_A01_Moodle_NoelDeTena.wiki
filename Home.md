@@ -19,7 +19,7 @@ Si estamos en Linux hacemos lo mismo pero con la versión del formato **.tgz**
 Una vez esté descargado y descomprimido metemos esa carpeta en **C:/xampp/htdocs** (Le podemos cambiar el nombre a la carpeta, es opcional)
 
 ## **Configuración PhpMyAdmin (base de datos)**
-
+Lo único que hay que hacer es crear la base de datos. Para eso vamos una vez dentro de PhpMyAdmin vamos a **Bases de datos** y creamos la nuestra, a poder ser con el mismo nombre que a carpeta que hemos movido a **htdocs**.
 
 
 
