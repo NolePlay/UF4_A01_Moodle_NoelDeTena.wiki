@@ -17,10 +17,12 @@ Si estamos en Windows nos descargamos la versión más reciente que sea estable 
 Si estamos en Linux hacemos lo mismo pero con la versión del formato **.tgz**
 
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/Descargar%20Moodle.PNG)
+________________________________________________________________________________________________________________________________________________
 
 Una vez esté descargado y descomprimido metemos esa carpeta en **C:/xampp/htdocs** (Le podemos cambiar el nombre a la carpeta, es opcional) La mía se llama **moodle_noel**
 
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/htdocs-moodle.PNG)
+________________________________________________________________________________________________________________________________________________
 
 ## **Configuración PhpMyAdmin (base de datos)**
 Lo primero es ejecutar los servicios **Apache** y **MySQL** del XAMPP para poder acceder a la base de datos.
@@ -28,10 +30,12 @@ Lo primero es ejecutar los servicios **Apache** y **MySQL** del XAMPP para poder
 Luego escribimos en el navegador favorito **localhost/**, le damos enter y nos saldrá la página principal de PhpMyAdmin.
 
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/PhpMyAdmin-localhost.PNG)
+________________________________________________________________________________________________________________________________________________
 
 A continuación lo único que hay que hacer es crear la base de datos. Para eso vamos a PhpMyAdmin y una vez dentro vamos a **Bases de datos** y creamos la nuestra, a poder ser con el mismo nombre que a carpeta que hemos movido a **htdocs**.
 
 ![](https://github.com/NolePlay/UF4_A01_Moodle_NoelDeTena/blob/main/PhpMyAdmin-crear%20base%20de%20datos.PNG)
+________________________________________________________________________________________________________________________________________________
 
 ## **Instalación Moodle**
 Para entrar en la instalación de Moodle, habiendo completado todos los pasos anteriores, vamos al navegador y buscamos **localhost/moodle_noel/install.php**. A continuación seleccionamos el idioma en el que queremos que esté el Moodle.
